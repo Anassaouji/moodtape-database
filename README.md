@@ -1,10 +1,5 @@
 # 🎵 Moodtape — Music Playlist Database
 
-![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Database-orange)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
 ## 📖 Présentation du projet
 
 Moodtape est un projet Back-End de conception et de gestion d'une base de données relationnelle dédiée aux playlists musicales.
@@ -70,7 +65,7 @@ moodtape-database/
 
 ### ERD V1 — Relation One-to-Many (1:N)
 
-![ERD V1](./captures/erd-v1.png)
+![ERD V1](./captures/diagrammes/ERD.png)
 
 La première version de la base de données repose sur deux entités principales : `playlists` et `morceaux`.
 
