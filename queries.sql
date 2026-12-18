@@ -39,7 +39,7 @@ select count(*) as nombre_morceaux from morceaux where playlist_id = 1;
 
 **Niveau 5 — Regrouper :**
 select genre, count(*) as nombre_par_group from morceaux group by genre;
-select artiste,sum(nmbr_ecoutes) as total_ecoutes from morceaux group by artiste order by total_ecoutes ;
+select artiste,sum(nmbr_ecoutes) as total_ecoutes from morceaux group by artiste order by total_ecoutes;
 
 select genre,count(*) as nombre_morceaux from morceaux group by genre having nombre_morceaux >=3;
 
