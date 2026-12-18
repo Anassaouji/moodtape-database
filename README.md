@@ -284,7 +284,7 @@ Les objectifs sont les suivants :
 
 ### ERD V2 — Relation Many-to-Many (N:N)
 
-![ERD V2](./captures/erd-v2.png)
+![ERD V2](./captures/diagrammes/ManyToMany.png)
 
 ### Problématique
 
